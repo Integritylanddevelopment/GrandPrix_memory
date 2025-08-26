@@ -1,0 +1,38 @@
+{
+  "cache_info": {
+    "purpose": "Merge processing and search cache",
+    "created": "06-20_12-15PM",
+    "max_size_mb": 300,
+    "cleanup_policy": "LRU"
+  },
+  "cache_types": {
+    "similarity_calculations": "Cached similarity scores",
+    "merge_candidates": "Cached merge candidate analysis",
+    "search_results": "Cached search results",
+    "relationship_maps": "Cached relationship data"
+  },
+  "settings": {
+    "auto_cleanup": true,
+    "expiry_hours": 12,
+    "compression": true
+  },
+  "autonomous_evolution": {
+    "enabled": true,
+    "last_evolved": "2025-07-30T23:14:10.821866",
+    "evolution_count": 1,
+    "improvements": []
+  },
+  "monitoring": {
+    "enabled": true,
+    "health_checks": true,
+    "performance_tracking": true,
+    "error_reporting": true
+  },
+  "version": "1.0.0",
+  "last_updated": "2025-07-30T23:16:42.560794",
+  "metadata": {
+    "auto_improved": true,
+    "improvement_date": "2025-07-30T23:16:42.560794",
+    "file_path": "memory\\c_short_term_memory\\merged\\storage\\cache\\.cache_info.json"
+  }
+}

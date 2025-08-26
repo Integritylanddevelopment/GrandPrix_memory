@@ -1,0 +1,38 @@
+{
+  "cache_info": {
+    "purpose": "Search and processing cache",
+    "created": "06-20_12-00PM",
+    "max_size_mb": 500,
+    "cleanup_policy": "LRU"
+  },
+  "cache_types": {
+    "search_results": "Cached search query results",
+    "file_metadata": "Cached file metadata",
+    "embeddings": "Temporary embedding cache",
+    "processed_content": "Pre-processed content cache"
+  },
+  "settings": {
+    "auto_cleanup": true,
+    "expiry_hours": 24,
+    "compression": true
+  },
+  "autonomous_evolution": {
+    "enabled": true,
+    "last_evolved": "2025-07-30T23:14:10.384032",
+    "evolution_count": 1,
+    "improvements": []
+  },
+  "monitoring": {
+    "enabled": true,
+    "health_checks": true,
+    "performance_tracking": true,
+    "error_reporting": true
+  },
+  "version": "1.0.0",
+  "last_updated": "2025-07-30T23:16:43.056363",
+  "metadata": {
+    "auto_improved": true,
+    "improvement_date": "2025-07-30T23:16:43.057363",
+    "file_path": "memory\\c_short_term_memory\\Index\\storage\\cache\\.cache_info.json"
+  }
+}
